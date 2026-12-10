@@ -31,6 +31,8 @@ Evaluacion_Sumativa_U2_Automatas/
 │   ├── automata.py                        # AFD fuerza bruta, equivalencia, Monitor por IP
 │   ├── sintactico.py                      # abstraer(), Parser LL(1), análisis ambigüedad
 │   └── test_proto.py                      # Suite de pruebas unittest (31 tests)
+├── Grupo4_ES2.pdf
+├── Diapositivas_Grupo4_ES2.pdf
 └── README.md                              # Este archivo
 ```
 
