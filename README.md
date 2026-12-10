@@ -2,14 +2,6 @@
 
 Análisis de registros de autenticación SSH para detección de ataques de fuerza bruta mediante tres niveles formales: léxico (expresiones regulares), estados (autómatas finitos deterministas) y sintáctico (gramática libre de contexto).
 
-**Universidad:** Universidad Nacional de Loja  
-**Facultad:** Facultad de la Energía, las Industrias y los Recursos No Renovables  
-**Materia:** Teoría de Autómatas y Computabilidad Avanzada  
-**Ciclo:** Sexto "A"  
-**Docente:** Ing. Genoveva Suing  
-**Fecha:** 09 de Diciembre de 2026  
-**Repositorio:** https://github.com/IsraelSRodriguezT/Evaluacion_Sumativa_U2_Automatas.git
-
 ## Integrantes y roles
 
 | Integrante | Rol principal | Aportes concretos | % Participación |
@@ -184,6 +176,8 @@ GLC para validar reglas de firewall encadenadas:
 [2] M. H. M. Bhuiyan, B. Çakar, E. H. Burmane, J. C. Davis, and C.-A. Staicu, "SoK: A Literature and Engineering Review of Regular Expression Denial of Service (ReDoS)," in *Proceedings of the 20th ACM Asia Conference on Computer and Communications Security (ASIA CCS '25)*, Hanoi, Vietnam, 2025, pp. 1659–1675, doi: 10.1145/3708821.3733912.
 
 [3] Baeldung, "A Guide to POSIX," www.baeldung.com. Accessed: Dec. 09, 2026. [Online]. Available: https://www.baeldung.com/linux/posix
+
+[4]“User/Group Name Syntax,” Systemd.io. Accessed: Dec. 09, 2026. [Online]. Available: https://systemd.io/USER_NAMES/
 
 ## Declaración de uso de IA
 
